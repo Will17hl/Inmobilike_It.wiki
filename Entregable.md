@@ -17,7 +17,7 @@ El proyecto abarca desde el registro de usuarios con roles diferenciados (huésp
 **Beneficio de la propuesta:** 
 Centralizar y agilizar el proceso de búsqueda y contacto para bienes raíces en una plataforma unificada, segura y fácil de usar, disminuyendo los tiempos de intermediación y ofreciendo una experiencia visual e interactiva mejorada al usuario.
 
-### Modelo Verbal Definitivo
+### Diagrama de clases
 
 <img width="461" height="447" alt="Screenshot 2026-03-22 at 3 17 55 PM" src="https://github.com/user-attachments/assets/e9718ebc-7e55-4fed-9065-2eff9f2a9199" />
 
