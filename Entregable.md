@@ -1,6 +1,9 @@
 <a name="entregable"></a>
-## 1. Entregable
+## 1. Aspectos generales
 
+### Logo del equipo
+
+![WhatsApp Image 2026-03-22 at 15 25 48](https://github.com/user-attachments/assets/b38d7844-65b8-42af-82e2-77d8501f212a)
 ### Modelo Verbal Definitivo
 
 **Consiste en:** 
