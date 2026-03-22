@@ -1,4 +1,4 @@
-<a name="entregable"></a>
+
 ## 1. Aspectos generales
 
 ### Logo del equipo
@@ -54,7 +54,7 @@ flowchart TD
 
 ---
 
-<a name="guia-de-estilo"></a>
+
 ## 2. Guía de Estilo de Programación
 
 Para este proyecto hemos decidido adoptar la guía de estilo de programación oficial de Python, **PEP 8**, combinada con las buenas prácticas de la documentación de Django.
@@ -68,7 +68,7 @@ Para este proyecto hemos decidido adoptar la guía de estilo de programación of
 
 ---
 
-<a name="reglas-de-programacion"></a>
+
 ## 3. Reglas de Programación del Proyecto Django
 
 
