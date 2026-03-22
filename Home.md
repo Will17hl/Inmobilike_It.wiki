@@ -17,5 +17,5 @@ A continuación, encontrarás los enlaces a la documentación principal de nuest
 2. [Guía de Estilo de Programación](https://github.com/Will17hl/Inmobilike_It/wiki/Entregable)
 3. [Reglas de Programación](https://github.com/Will17hl/Inmobilike_It/wiki/Entregable)
 4. [Funcionalidades Interesantes](https://github.com/Will17hl/Inmobilike_It/wiki/Funcionalidades)
-5. [Pantallazos](#pantallazos)
+5. [Pantallazos](https://github.com/Will17hl/Inmobilike_It/wiki/Pantallazos)
 
