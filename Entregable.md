@@ -68,7 +68,6 @@ Para este proyecto hemos decidido adoptar la guía de estilo de programación of
 <a name="reglas-de-programacion"></a>
 ## 3. Reglas de Programación del Proyecto Django
 
-*(Si un compañero envía un push que no siga estas reglas, por favor remitirlo a esta página de la Wiki).*
 
 ### Reglas para Controladores (Vistas / `views.py`)
 1. **Seguridad obligatoria:** Toda vista que requiera autenticación debe estar decorada con `@login_required` o usar mixins si son clases.
