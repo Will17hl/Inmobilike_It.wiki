@@ -12,3 +12,10 @@ Bienvenido a la Wiki oficial de **Inmobilike-It**.
 
 ## Páginas de la Wiki
 A continuación, encontrarás los enlaces a la documentación principal de nuestro proyecto:
+
+1. [Entregable (Modelo Verbal y Arquitectura)](#entregable)
+2. [Guía de Estilo de Programación](#guia-de-estilo)
+3. [Reglas de Programación](#reglas-de-programacion)
+4. [Funcionalidades Interesantes](#funcionalidades)
+5. [Pantallazos](#pantallazos)
+
