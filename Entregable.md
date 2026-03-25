@@ -22,7 +22,116 @@ Centralizar y agilizar el proceso de búsqueda y contacto para bienes raíces en
 
 ### Diagrama de clases
 
-<img width="461" height="447" alt="Screenshot 2026-03-22 at 3 17 55 PM" src="https://github.com/user-attachments/assets/e9718ebc-7e55-4fed-9065-2eff9f2a9199" />
+
+
+```mermaid
+classDiagram
+    class User {
+        +String username
+        +String email
+        +String password
+        +save()
+        +delete()
+        +__str__() String
+    }
+    class AgentProfile {
+        +String phone
+        +String agency_name
+        +save()
+        +__str__() String
+    }
+    class Location {
+        +String city
+        +String neighborhood
+        +String address
+        +save()
+        +__str__() String
+    }
+    class Property {
+        +String title
+        +String description
+        +String operation
+        +Decimal price
+        +Integer bedrooms
+        +Integer bathrooms
+        +Decimal area_m2
+        +Boolean is_active
+        +save()
+        +delete()
+        +__str__() String
+    }
+    class PropertyImage {
+        +Image image
+        +URL image_url
+        +Boolean is_cover
+        +save()
+        +delete()
+        +__str__() String
+    }
+    class PropertyPayment {
+        +Decimal amount
+        +String currency
+        +String status
+        +String stripe_session_id
+        +DateTime paid_at
+        +save()
+        +__str__() String
+    }
+    class Favorite {
+        +DateTime created_at
+        +save()
+        +delete()
+        +__str__() String
+    }
+    
+    class Conversation {
+        +DateTime created_at
+        +DateTime updated_at
+        +save()
+        +__str__() String
+    }
+    class Message {
+        +String content
+        +DateTime created_at
+        +Boolean is_read
+        +save()
+        +__str__() String
+    }
+    
+    %% Clase de lógica de negocios (Servicios)
+    class PropertyService {
+        <<Service>>
+        +list_active_properties(filters) QuerySet
+        +get_property_detail(property_id) Property
+        +get_agent_properties(agent) QuerySet
+        +get_cover_image(property_obj) PropertyImage
+        +get_property_images(property_obj) QuerySet
+        +create_property(agent, location_form, property_form, files) Property
+    }
+
+    User "1" -- "0..1" AgentProfile : Perfil de anfitrión
+    Location "1" <-- "0..*" Property : Ubicada en
+    AgentProfile "1" <-- "0..*" Property : Administrada por
+    
+    Property "1" <-- "0..*" PropertyImage : Tiene
+    Property "1" <-- "0..*" PropertyPayment : Recibe pago
+    User "1" <-- "0..*" PropertyPayment : Paga
+    
+    User "1" <-- "0..*" Favorite : Marca
+    Property "1" <-- "0..*" Favorite : Marcada como
+    
+    Property "1" <-- "0..*" Conversation : Acerca de
+    User "1" <-- "0..*" Conversation : Comprador
+    User "1" <-- "0..*" Conversation : Asesor
+    
+    Conversation "1" <-- "0..*" Message : Contiene
+    User "1" <-- "0..*" Message : Remitente
+    
+    %% Relación de uso
+    PropertyService ..> Property : Gestiona >
+    PropertyService ..> PropertyImage : Crea >
+
+```
 
 
 ### Diagrama de Arquitectura MVT
